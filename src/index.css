@@ -1,0 +1,250 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Sunset ambient background palette */
+    --background: 25 30% 98%;
+    --foreground: 220 25% 15%;
+
+    --card: 20 25% 99%;
+    --card-foreground: 220 25% 15%;
+
+    --popover: 20 25% 99%;
+    --popover-foreground: 220 25% 15%;
+
+    /* Deep sunset blue primary - intelligence & reliability */
+    --primary: 220 95% 25%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Warm coral-orange secondary - energy & warmth */
+    --secondary: 20 85% 65%;
+    --secondary-foreground: 220 25% 15%;
+
+    /* Warm sunset muted - natural, calming */
+    --muted: 30 25% 94%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Vibrant coral accent - value & optimism */
+    --accent: 15 90% 68%;
+    --accent-foreground: 220 25% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 92%;
+    --input: 30 20% 92%;
+    --ring: 220 95% 25%;
+
+    /* Sunset/Sunrise brand gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(220, 95%, 25%), hsl(15, 90%, 68%)); /* deep sunset blue → vibrant coral */
+    --gradient-sage: linear-gradient(135deg, hsl(20, 85%, 65%), hsl(25, 80%, 70%)); /* coral-orange variations */
+    --gradient-subtle: linear-gradient(180deg, hsl(25, 30%, 98%), hsl(30, 25%, 95%)); /* warm sunset ambient */
+    --gradient-ambient: linear-gradient(135deg, hsl(30, 25%, 97%), hsl(20, 20%, 96%), hsl(35, 15%, 97%)); /* multi-tonal sunset ambient */
+    --gradient-twilight: linear-gradient(180deg, hsl(220, 20%, 96%), hsl(240, 15%, 94%)); /* evening twilight ambient */
+    /* Sunset/Sunrise brand gradients */
+    --gradient-aurora: linear-gradient(135deg, hsl(220, 95%, 25%), hsl(240, 85%, 35%)); /* deep blue → purple twilight */
+    --gradient-sunset: linear-gradient(135deg, hsl(220, 95%, 25%), hsl(15, 90%, 68%), hsl(35, 85%, 70%)); /* blue → coral → golden */
+    --gradient-citrus: linear-gradient(135deg, hsl(15, 90%, 68%), hsl(35, 85%, 70%)); /* coral → golden orange */
+    --gradient-ocean: linear-gradient(135deg, hsl(220, 95%, 25%), hsl(210, 85%, 35%)); /* deep blue → ocean blue */
+    /* Reversed variants for mirrored CTAs */
+    --gradient-aurora-rev: linear-gradient(315deg, hsl(220, 95%, 25%), hsl(240, 85%, 35%));
+    --gradient-sunset-rev: linear-gradient(315deg, hsl(220, 95%, 25%), hsl(15, 90%, 68%), hsl(35, 85%, 70%));
+    --gradient-citrus-rev: linear-gradient(315deg, hsl(15, 90%, 68%), hsl(35, 85%, 70%));
+    --gradient-ocean-rev: linear-gradient(315deg, hsl(220, 95%, 25%), hsl(210, 85%, 35%));
+    /* Warm coral CTA */
+    --gradient-mint: linear-gradient(135deg, hsl(20, 85%, 65%), hsl(25, 80%, 70%));
+    --gradient-mint-rev: linear-gradient(315deg, hsl(20, 85%, 65%), hsl(25, 80%, 70%));
+    
+    --shadow-warm: 0 4px 20px -4px hsl(220, 95%, 25%, 0.15);
+    --shadow-soft: 0 8px 30px -8px hsl(220, 25%, 15%, 0.1);
+    --shadow-journal: 0 2px 20px -2px hsl(20, 85%, 65%, 0.2);
+    /* Sunset/Sunrise brand glows */
+    --shadow-glow: 0 0 24px 0 hsla(220, 95%, 25%, 0.35);
+    --shadow-glow-purple: 0 0 28px 0 hsla(220, 95%, 25%, 0.45);
+    --shadow-glow-yellow: 0 0 28px 0 hsla(15, 90%, 68%, 0.45);
+    --shadow-glow-blue: 0 0 28px 0 hsla(220, 95%, 25%, 0.45);
+    --shadow-glow-mint: 0 0 28px 0 hsla(20, 85%, 65%, 0.45);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --radius: 2rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Animated gradient halo (non-rotating, pulsing) */
+@keyframes halo-pulse { 
+  0% { transform: scale(1.00); opacity: .40; }
+  100% { transform: scale(1.01); opacity: .20; }
+}
+
+@layer utilities {
+  .glow-halo { position: relative; isolation: isolate; }
+  .glow-halo::before {
+    content: "";
+    position: absolute;
+    inset: -36px;
+    border-radius: inherit;
+    padding: 36px;
+    background:
+      radial-gradient(80% 60% at 30% 35%, hsla(220,95%,25%,.18) 20%, transparent 85%),
+      radial-gradient(70% 60% at 70% 65%, hsla(15,90%,68%,.16) 20%, transparent 88%),
+      radial-gradient(90% 70% at 50% 50%, hsla(35,85%,70%,.14) 18%, transparent 88%),
+      radial-gradient(60% 50% at 20% 80%, hsla(240,85%,35%,.14) 18%, transparent 88%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    filter: blur(60px) saturate(110%);
+    animation: halo-pulse 10s ease-in-out infinite alternate;
+    z-index: -1;
+    pointer-events: none;
+    will-change: filter, transform, opacity;
+  }
+}
+
+/* Cursor proximity glow for cards and buttons */
+@layer utilities {
+  .proximity-glow { position: relative; isolation: isolate; border-radius: inherit; overflow: visible; --glowScale: 1; }
+  .proximity-glow::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 6px; /* inner glow thickness */
+    background: radial-gradient(220px 220px at var(--glowX,50%) var(--glowY,50%),
+      hsl(220 95% 25% / calc(var(--glowOpacity, 0) * var(--glowScale) * .9)) 0%,
+      hsl(15 90% 68% / calc(var(--glowOpacity, 0) * var(--glowScale) * .7)) 35%,
+      transparent 70%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    filter: blur(22px);
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+    z-index: 0; /* above card background, below content */
+  }
+
+  /* Edge ring that lights up near the cursor, masked to the border only */
+  .proximity-glow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 2px; /* ring thickness */
+    background:
+      radial-gradient(140px 140px at var(--glowX,50%) var(--glowY,50%),
+        hsl(15 90% 68% / calc(var(--glowOpacity, 0) * var(--glowScale) * 0.9)) 0%,
+        hsl(220 95% 25% / calc(var(--glowOpacity, 0) * var(--glowScale) * 0.8)) 35%,
+        transparent 65%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    filter: blur(10px);
+    pointer-events: none;
+    z-index: 1; /* above ::before but under content */
+  }
+}
+
+/* Enhanced smooth scrolling with momentum */
+html {
+  scroll-behavior: auto; /* We'll handle this with JS for more control */
+  scroll-padding-top: 80px; /* Account for fixed navbar */
+}
+
+/* Better scroll performance */
+body {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Smooth momentum scrolling styles */
+.smooth-scroll-container {
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar styling for better visual feedback */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
