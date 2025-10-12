@@ -30,13 +30,13 @@ const Hero = () => {
         </h1>
         
         <p className="font-body text-lg sm:text-xl md:text-2xl text-muted-foreground mb-8 sm:mb-12 max-w-3xl mx-auto leading-relaxed px-4 sm:px-0">
-          We help startups and small businesses automate, innovate, and grow with AI; without the big price tag or complexity.
+          We help small businesses unlock AI to save hours, cut costs, and stay competitive. No tech team or massive budget required.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center px-4">
           <EnhancedBookingWidget
-            trigger={<Button variant="hero" size="xl" className="hover:animate-none rounded-full px-6 sm:px-8 py-3 sm:py-4 min-h-[48px] glow-halo proximity-glow text-sm sm:text-base">Book an Introduction call</Button>}
-            title="Book an Introduction call"
+            trigger={<Button variant="hero" size="xl" className="hover:animate-none rounded-full px-6 sm:px-8 py-3 sm:py-4 min-h-[48px] glow-halo proximity-glow text-sm sm:text-base">Book a free strategy call</Button>}
+            title="Book a free strategy call"
             usePreForm={true}
           />
           <Link to="/founder-alignment" className="w-full sm:w-auto">
@@ -50,15 +50,15 @@ const Hero = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-16 pt-12 border-t border-border">
           <div className="text-center">
             <div className="text-3xl font-bold text-primary mb-2">2-4 weeks</div>
-            <p className="text-muted-foreground">Average first release</p>
+            <p className="text-muted-foreground">First release live</p>
           </div>
           <div className="text-center">
             <div className="text-3xl font-bold text-primary mb-2">70%</div>
-            <p className="text-muted-foreground">Clients extend beyond audit</p>
+            <p className="text-muted-foreground">Continue after first project</p>
           </div>
           <div className="text-center">
-            <div className="text-3xl font-bold text-primary mb-2">90%</div>
-            <p className="text-muted-foreground">Satisfaction rate</p>
+            <div className="text-3xl font-bold text-primary mb-2">3-5x</div>
+            <p className="text-muted-foreground">Average ROI on first automation</p>
           </div>
         </div>
       </div>

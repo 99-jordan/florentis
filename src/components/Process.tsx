@@ -9,27 +9,27 @@ const Process = () => {
     {
       number: "01",
       title: "Discovery and scope call",
-      description: "We start with understanding your goals and challenges."
+      description: "We start with understanding your goals, challenges, and constraints."
     },
     {
       number: "02", 
-      title: "Solutions sourced, or scoped and prototyped",
-      description: "We find solutions that already exist, or build a custom prototype tool in 1-2 week sprints."
+      title: "Solutions sourced or prototyped",
+      description: "We find solutions that already exist, or build a custom prototype in 1 to 2 week sprints."
     },
     {
       number: "03",
       title: "Validation and feedback loop", 
-      description: "Launch to your users and gather actionable insights."
+      description: "Launch to your users and gather actionable insights that guide iteration."
     },
     {
       number: "04",
       title: "Handover or continue partnership",
-      description: "Either we hand you the keys or continue our partnership."
+      description: "Either we hand you the keys with full documentation, or continue our partnership."
     },
     {
       number: "05",
-      title: "AI education to scale and upskill you and your team",
-      description: "Equip your team with Mini Masterclasses to stay ahead of the curve."
+      title: "AI education to scale and upskill your team",
+      description: "Equip your team with Mini Masterclasses so you stay ahead of the curve."
     }
   ];
 
@@ -37,32 +37,32 @@ const Process = () => {
     {
       title: "Discovery and scope call",
       description: "We start with understanding your vision, constraints, and success metrics.",
-      details: "In this comprehensive 1-3 hour session, we dive deep into your business model, target users, technical constraints, and success metrics. We'll map out the core user journey and identify the minimum viable feature set that will provide maximum learning.",
-      deliverables: ["User journey map", "Technical architecture overview", "Project timeline", "Success metrics definition"]
+      details: "In this comprehensive 1 to 3 hour session, we dive deep into your business model, target users, technical constraints, and success metrics. We'll map out the core user journey and identify the minimum viable feature set that will provide maximum learning and fastest time to value.",
+      deliverables: ["User journey map", "Technical architecture overview", "Project timeline with milestones", "Success metrics definition"]
     },
     {
-      title: "Solutions sourced, or scoped and prototyped",
+      title: "Solutions sourced or prototyped",
       description: "Rapid development using modern tools and proven methodologies.",
-      details: "Using our proven tech stack (Lovable, GPT, Cursor), we will find solutions that already exist, or build a custom prototype product in 1-2 week sprints. Each sprint delivers working features that you can test and provide feedback on. We maintain constant communication through daily updates and weekly demo calls.",
+      details: "Using our proven tech stack (Lovable, GPT, Cursor), we find solutions that already exist or build a custom prototype in 1 to 2 week sprints. Each sprint delivers working features you can test and provide feedback on. We maintain constant communication through daily updates and weekly demo calls.",
       deliverables: ["Working MVP prototype", "AI solution documentation", "Actionable AI roadmap", "Recommendations for longer term development"]
     },
     {
       title: "Validation and feedback loop",
-      description: ".",
-      details: "We help you launch to your first users and set up proper feedback collection mechanisms. This includes analytics setup, user interview frameworks, and A/B testing infrastructure to gather meaningful data about product-market fit.",
-      deliverables: ["Live product deployment", "Tool Guidance", "User feedback system", "Initial user insights report"]
+      description: "Launch to real users and gather actionable insights.",
+      details: "We help you launch to your first users and set up proper feedback collection mechanisms. This includes analytics setup, user interview frameworks, and A/B testing infrastructure to gather meaningful data about product fit and ROI.",
+      deliverables: ["Live product deployment", "Tool guidance and training", "User feedback system", "Initial user insights report"]
     },
     {
       title: "Handover or continue partnership",
       description: "Either we hand you the keys or continue our partnership.",
-      details: "We provide comprehensive advice, action plans, and a long term roadmap. We will also provide all of our meeting notes, summaries. Alternatively, we can continue as your development partner with ongoing consultations, AI optimization, and product roadmap development. This is a compounding relationship. AI is evolving rapidly, and we want to be there with you every step of the way.",
-      deliverables: ["Complete Short, Mid and Longterm Roadmap", "Meeting Notes, Summaries", "Ongoing Consultations", "Partnership proposal if desired"]
+      details: "We provide comprehensive advice, action plans, and a long term roadmap. We also provide all meeting notes and summaries. Alternatively, we can continue as your development partner with ongoing consultations, AI optimization, and product roadmap development. This is a compounding relationship. AI evolves rapidly, and we want to be there with you every step of the way.",
+      deliverables: ["Complete short, mid and long term roadmap", "Meeting notes and summaries", "Ongoing consultations (if continuing)", "Partnership proposal if desired"]
     },
     {
-      title: "AI education to scale and upskill you and your team",
+      title: "AI education to scale and upskill your team",
       description: "Equip your team with AI workflows and best practices.",
-      details: "We share our AI-powered development workflows with your team through workshops and hands-on training. This includes prompt engineering, automation setup, and best practices for maintaining AI horsepower.",
-      deliverables: ["Team workshop recordings", "AI workflow playbooks", "Mini Masterclasses", "Ongoing Education Access"]
+      details: "We share our AI-powered development workflows with your team through workshops and hands-on training. This includes prompt engineering, automation setup, and best practices for maintaining AI capability without constant external support.",
+      deliverables: ["Team workshop recordings", "AI workflow playbooks", "Mini Masterclasses", "Ongoing education access"]
     }
   ];
 

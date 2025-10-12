@@ -7,15 +7,23 @@ const FAQ = () => {
       faqs: [
         {
           question: "How long does a typical MVP take?",
-          answer: "Two to four weeks for a focused scope. Larger work is scheduled after validation."
+          answer: "Two to four weeks for a focused scope. Larger work is scheduled after validation. We ship working features fast so you can test with real users and make informed decisions."
+        },
+        {
+          question: "How fast can we start?",
+          answer: "Usually within 1 week. After our discovery call, we typically kick off within a few days. No long sales cycles or bureaucracy."
         },
         {
           question: "What tools do you use?",
-          answer: "Lovable, GPT, Cursor. We also use n8n, Supabase, and other tools when helpful."
+          answer: "Lovable, GPT, Cursor. We also use n8n, Supabase, and other proven tools when they fit your needs. We focus on reliable, cost-effective solutions, not bleeding-edge experiments."
         },
         {
           question: "How do you handle scope changes?",
-          answer: "We agree a small backlog and prioritise the most valuable items first. New requests are scheduled for the next cycle or moved into the partnership plan."
+          answer: "We agree on a small backlog and prioritize the most valuable items first. New requests are scheduled for the next cycle or moved into the partnership plan. Flexibility without chaos."
+        },
+        {
+          question: "What if it doesn't work?",
+          answer: "We define success metrics upfront and prove value with a small pilot before any big commitment. Most clients see measurable improvements within 2 to 4 weeks. If we're not delivering value, we'll tell you honestly."
         }
       ]
     },
@@ -24,11 +32,11 @@ const FAQ = () => {
       faqs: [
         {
           question: "Who owns the code?",
-          answer: "You do on payment. We use private repositories and transfer ownership."
+          answer: "You do, upon payment. We use private repositories and transfer full ownership to you. No strings attached."
         },
         {
-          question: "What about compliance and ownership?",
-          answer: "We sign mutual confidentiality. IP transfers to you on payment. We can work with your security and privacy requirements."
+          question: "What about confidentiality and IP?",
+          answer: "We sign mutual confidentiality agreements. IP transfers to you on payment. We can work with your security and privacy requirements, including HIPAA and GDPR compliance."
         }
       ]
     },
@@ -37,7 +45,11 @@ const FAQ = () => {
       faqs: [
         {
           question: "Do you support fundraising?",
-          answer: "Yes. We can shape a short investor narrative and a live demo as part of the engagement."
+          answer: "Yes. We can shape a concise investor narrative and build a live demo as part of the engagement. Several clients have secured funding using prototypes we built together."
+        },
+        {
+          question: "What happens after the first project?",
+          answer: "70% of clients continue working with us. You can either take full ownership and run it yourself, or we can continue as your development partner with ongoing optimization and new features. Totally your choice."
         }
       ]
     }

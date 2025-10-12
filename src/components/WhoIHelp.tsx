@@ -3,19 +3,19 @@ import { Card, CardContent } from "@/components/ui/card";
 const WhoIHelp = () => {
   const audiences = [
     {
-      title: "Early‑Stage Startups",
+      title: "Early-Stage Startups",
       description:
-        "Build the next big thing on a tight budget. We act as your fractional AI team, guiding smart features that wow users and investors; without burning runway.",
+        "Build the next big thing on a tight budget. We act as your fractional AI team, shipping smart features that wow users and investors without burning runway. Get to market faster, impress stakeholders, and prove your concept with working prototypes in weeks, not months.",
     },
     {
       title: "Growing Small Businesses",
       description:
-        "Streamline operations and boost marketing with AI. Modernise processes with automation, predictive analytics, or chatbots to level‑up service and efficiency.",
+        "Scale without scaling costs. Modernize processes with automation, predictive analytics, or chatbots that level-up service and efficiency. Free your team from repetitive work so they can focus on what drives revenue and growth.",
     },
     {
       title: "Non-Tech Founders",
       description:
-        "You don't need a computer science degree to harness AI for your business. We help non technical founders implement smart AI solutions that automate tasks, generate sales, and accelerate growth while you focus on what you do best.",
+        "You don't need a computer science degree to harness AI for your business. We help non-technical founders implement smart AI solutions that automate tasks, generate sales, and accelerate growth while you focus on what you do best. Gain confidence and control without learning to code.",
     },
   ];
 
@@ -29,7 +29,7 @@ const WhoIHelp = () => {
             <span className="bg-gradient-citrus bg-clip-text text-transparent">Who We Help</span>
           </h2>
           <p className="font-body text-xl text-muted-foreground max-w-3xl mx-auto">
-            Ambitious founders and small‑business owners who suspect AI could transform their business but aren’t sure where to start.
+            Ambitious founders and small business owners who know AI could transform their business but aren't sure where to start.
           </p>
         </div>
 
@@ -47,7 +47,7 @@ const WhoIHelp = () => {
         </div>
 
         <p className="text-center text-muted-foreground mt-10 max-w-3xl mx-auto">
-          We understand your constraints... limited time, limited budget, lots of uncertainty. and we know how to deliver quick wins that build momentum.
+          We understand your constraints: limited time, limited budget, lots of uncertainty. We know how to deliver quick wins that build momentum and prove value fast.
         </p>
       </div>
     </section>

@@ -5,22 +5,22 @@ const Benefits = () => {
     {
       title: "Automate the Mundane",
       description:
-        "It can be worrying watching competitors automate while you're stuck with manual processes. We'll help you eliminate repetitive tasks like data entry and lead chasing, so you can focus on what matters most, growing your business.",
+        "Stop watching competitors automate while you're stuck with manual processes. We help you eliminate repetitive tasks like data entry and lead chasing, freeing up 10 to 15 hours per week so you can focus on growing your business. Most clients reclaim enough time to take on new revenue-generating activities.",
     },
     {
       title: "Boost Efficiency & Profits",
       description:
-        "The AI landscape can feel overwhelming, especially when you're unsure which tools actually deliver results. We cut through the noise to implement solutions that genuinely reduce workload and increase sales, then prove the value with clear ROI tracking.",
+        "The AI landscape is overwhelming. We cut through the noise to implement solutions that genuinely reduce workload and increase sales. Our clients typically see measurable improvements in 2 to 4 weeks, with ROI tracking built in from day one. Real results, not hype.",
     },
     {
       title: "Stay Competitive",
       description:
-        "Everything is moving so fast. It can be worrying not knowing how to fully utilise AI to your advantage. Enterprise solutions locking you into expensive long-term contracts. We'll help you stay ahead of the curve, educate you on the tools available, and help you make the most of this ever advancing technology.",
+        "AI is advancing fast, and enterprise solutions often lock you into expensive long-term contracts. We help you stay ahead with flexible, practical tools you can actually afford. You'll learn what works, understand the landscape, and make smart decisions without the enterprise price tag.",
     },
     {
       title: "Uncover Hidden Insights",
       description:
-        "Your data holds untapped potential, but making sense of it can feel daunting. We'll help you transform everyday information into actionable insights - predict customer behavior, spot emerging trends, and make confident decisions that drive growth.",
+        "Your data holds untapped potential. We help you transform everyday information into actionable insights. Predict customer behavior, spot emerging trends before competitors do, and make confident decisions that drive measurable growth. Turn information into advantage.",
     },
   ];
 

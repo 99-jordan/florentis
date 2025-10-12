@@ -7,28 +7,34 @@ import { Badge } from "@/components/ui/badge";
 const Services = () => {
   const offerings = [
     {
-      title: "AI Opportunity Assessment (Free Introduction)",
-      description: "An introductory call to see if we can work together and discuss the potential of AI for your business. We'll explore your challenges and see where there's a good fit.",
+      title: "Free AI Opportunity Call",
+      badge: "Entry",
+      description: "A 15 to 30 minute call to spot 1 to 2 high-ROI opportunities. We'll explore your challenges and identify where AI can deliver the fastest wins. No sales pitch, just practical ideas.",
     },
     {
-      title: "AI Strategy & Roadmap",
-      description: "A step‑by‑step action plan aligned with your goals. We select tools and platforms that fit your budget and team, giving you a realistic, personalized playbook.",
+      title: "Strategy & Roadmap",
+      badge: "Planning",
+      description: "A step by step action plan aligned with your goals, budget, and team. We select tools and platforms that fit your reality, giving you a lean, personalized playbook you can actually execute.",
     },
     {
       title: "Rapid Prototyping & MVP Development",
-      description: "Build a focused + scalable prototype in weeks e.g., a website chatbot, automated reporting, or a simple predictive model; Built to prove value quickly.",
+      badge: "Proof",
+      description: "Build a focused, scalable prototype in 2 to 4 weeks. Examples: a website chatbot, automated reporting, or a predictive model. Built to prove value quickly and win stakeholder buy-in.",
     },
     {
       title: "AI Implementation & Integration",
-      description: "Scale what works. Scrape what doesn't. We integrate cost‑effective, reliable AI into your workflows using proven services and tools, customized to your needs.",
+      badge: "Scale",
+      description: "Scale what works. Ditch what doesn't. We integrate cost-effective, reliable AI into your workflows using proven tools customized to your needs. Get it live and start seeing ROI.",
     },
     {
-      title: "Team Training",
-      description: "Hands‑on & interactive training and simple docs so your team can confidently use and iterate on the solution without constant developer fees and support. You can become the highly efficient utilising AI with a simple framework.",
+      title: "Team Training & Enablement",
+      badge: "Empower",
+      description: "Hands-on training and simple documentation so your team can confidently use and iterate on the solution without constant developer fees. Become highly efficient with AI using a simple framework.",
     },
     {
-      title: "Ongoing Support & Optimisation (Optional, but recommended)",
-      description: "Regular calls to see how you're getting on, and how we can improve the solution. We'll also offer tailored updates we've found that will help you stay on top of the AI game.",
+      title: "Ongoing Support & Optimization",
+      badge: "Partnership",
+      description: "Regular check-ins to improve the solution and share tailored updates. We help you stay on top of the AI game as your business grows. This is where ROI compounds over time.",
     },
   ];
 
@@ -42,7 +48,7 @@ const Services = () => {
             <span className="bg-gradient-aurora bg-clip-text text-transparent">What We Offer</span>
           </h2>
           <p className="font-body text-xl text-muted-foreground max-w-2xl mx-auto">
-            End‑to‑end AI consulting and implementation, tailored to startups and small businesses.
+            End to end AI consulting and implementation, tailored to startups and small businesses.
           </p>
         </div>
 
@@ -50,6 +56,7 @@ const Services = () => {
           {offerings.map((offering) => (
             <Card key={offering.title} className="shadow-soft hover:shadow-glow transition-smooth border bg-card/80 backdrop-blur-sm glow-halo proximity-glow flex flex-col">
               <CardHeader className="text-center p-5 md:p-6">
+                <Badge variant="secondary" className="mb-3 bg-primary/10 text-primary">{offering.badge}</Badge>
                 <CardTitle className="text-2xl md:text-3xl font-bold text-foreground">{offering.title}</CardTitle>
                 <CardDescription className="text-base md:text-lg mt-2">
                   {offering.description}
@@ -63,8 +70,8 @@ const Services = () => {
         <div className="max-w-5xl mx-auto mt-10 text-center px-4">
           <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center">
             <EnhancedBookingWidget
-              trigger={<Button variant="hero" size="xl" className="rounded-full px-6 sm:px-8 py-3 sm:py-4 min-h-[48px] glow-halo proximity-glow text-sm sm:text-base">Book strategy call</Button>}
-              title="Book an Introduction call"
+              trigger={<Button variant="hero" size="xl" className="rounded-full px-6 sm:px-8 py-3 sm:py-4 min-h-[48px] glow-halo proximity-glow text-sm sm:text-base">Book a free call (no sales pitch, just ideas)</Button>}
+              title="Book a free strategy call"
               usePreForm={true}
             />
             <Link to="/founder-alignment" className="w-full sm:w-auto">
